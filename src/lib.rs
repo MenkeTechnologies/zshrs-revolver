@@ -356,7 +356,7 @@ fn revolver(host: &Host, args: &Args) -> c_int {
 
 declare_plugin! {
     name: "revolver",
-    version: "0.2.4",
+    version: "0.2.5",
     builtins: {
         "revolver" => revolver,
     },
